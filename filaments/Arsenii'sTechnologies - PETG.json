@@ -2,8 +2,14 @@
     "activate_air_filtration": [
         "1"
     ],
+    "activate_chamber_temp_control": [
+        "1"
+    ],
     "adaptive_pressure_advance_bridges": [
         "0.056"
+    ],
+    "chamber_temperature": [
+        "40"
     ],
     "complete_print_exhaust_fan_speed": [
         "100"
@@ -26,9 +32,6 @@
     "filament_density": [
         "1.23"
     ],
-    "filament_diameter": [
-        "1.75"
-    ],
     "filament_max_volumetric_speed": [
         "12"
     ],
@@ -39,10 +42,10 @@
         "Arsenii'sTechnologies - PETG"
     ],
     "filament_shrink": [
-        "99.5%"
+        "99.6%"
     ],
     "filament_shrinkage_compensation_z": [
-        "99.5%"
+        "99.6%"
     ],
     "filament_type": [
         "PETG"
@@ -50,6 +53,12 @@
     "from": "User",
     "full_fan_speed_layer": [
         "1"
+    ],
+    "hot_plate_temp": [
+        "70"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "70"
     ],
     "inherits": "Arsenii'sTechnologies - PLA",
     "name": "Arsenii'sTechnologies - PETG",
@@ -65,19 +74,22 @@
     "nozzle_temperature_range_low": [
         "220"
     ],
+    "overhang_fan_speed": [
+        "30"
+    ],
     "overhang_fan_threshold": [
         "25%"
-    ],
-    "pellet_flow_coefficient": [
-        "0.415752"
-    ],
-    "reduce_fan_stop_start_freq": [
-        "0"
     ],
     "slow_down_min_speed": [
         "35"
     ],
     "temperature_vitrification": [
+        "70"
+    ],
+    "textured_plate_temp": [
+        "70"
+    ],
+    "textured_plate_temp_initial_layer": [
         "70"
     ],
     "version": "0.0.0.0"
