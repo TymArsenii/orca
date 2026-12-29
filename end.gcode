@@ -1,3 +1,5 @@
+;end gcode ->
+
 G91 ;use relative coordinates
 G1 E-4 F5000 ;retract the filament
 G1 X5 Y5 Z0.2 F5000 ;wipe
@@ -10,9 +12,6 @@ M104 S0 ;turn off hotend
 M140 S0 ;turn off heatbed
 M84 ;disable motors
 
-
-
-
-
-
 ;Arsenii's Technologies
+
+;<- end gcode
