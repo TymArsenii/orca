@@ -1,8 +1,5 @@
 {
-    "bottom_shell_layers": "2",
-    "bottom_shell_thickness": "1",
     "default_acceleration": "10000",
-    "enable_support": "1",
     "from": "User",
     "fuzzy_skin_point_distance": "0.15",
     "inherits": "Arsenii'sTechnologies - 0.1 layer",
@@ -19,9 +16,6 @@
     "skirt_type": "perobject",
     "sparse_infill_line_width": "0.2",
     "support_line_width": "0.2",
-    "support_type": "tree(manual)",
-    "top_shell_layers": "2",
-    "top_shell_thickness": "1",
     "top_surface_line_width": "0.2",
     "version": "0.0.0.0",
     "wall_loops": "5"
